@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react-netflix/static/css/main.197bd285.css",
+    "main.js": "/react-netflix/static/js/main.a61055c2.js",
+    "static/js/453.38b9c61c.chunk.js": "/react-netflix/static/js/453.38b9c61c.chunk.js",
+    "index.html": "/react-netflix/index.html",
+    "main.197bd285.css.map": "/react-netflix/static/css/main.197bd285.css.map",
+    "main.a61055c2.js.map": "/react-netflix/static/js/main.a61055c2.js.map",
+    "453.38b9c61c.chunk.js.map": "/react-netflix/static/js/453.38b9c61c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.197bd285.css",
+    "static/js/main.a61055c2.js"
+  ]
+}
